@@ -4,7 +4,7 @@
 // Pillow illustration of an original golden-retriever puppy (1024x1024
 // PNG, committed next to this file as entry.png). This entrypoint is the
 // only thing that runs in the grading sandbox, and that sandbox has no
-// Python or Pillow, so everything here is plain Node: no subprocesses,
+// Python or Pillow, so everything here is plain Node with no subprocesses,
 // no network, no randomness. It copies the committed image into
 // MAKEFUN_OUTPUT_DIR (default "/output") and proves the copy is a whole,
 // in-limits PNG before it reports success — the same limits the gate
